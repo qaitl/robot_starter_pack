@@ -1,0 +1,5 @@
+- Create a Robot File to test a few sample features of this website: https://qaitl.github.io/sample_website/eshop.html, ie
+    - Check title
+    - Add a few productq to basket and check total
+    - Remove a product
+    - ...
